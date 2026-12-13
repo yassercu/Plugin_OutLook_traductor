@@ -1,0 +1,28 @@
+YSSR TRADUCTOR DE CORREOS - INSTALACION MANUAL
+
+Instalacion
+-----------
+1. Descomprime el paquete en una carpeta local.
+2. Cierra Outlook.
+3. Ejecuta Instalar-Traductor.cmd para instalarlo para el usuario actual.
+4. Abre Outlook y busca el grupo Traduccion en Inicio o Mensaje.
+
+Requisitos
+----------
+- Windows y .NET Framework 4.5 o superior.
+- Outlook clasico 2013 o superior, 32 o 64 bits.
+- Conexion HTTPS a translate.googleapis.com para traducir.
+
+Privacidad
+----------
+Al traducir, el texto visible del cuerpo se envia a Google por HTTPS. Los encabezados y
+adjuntos no forman parte de la solicitud, pero los datos personales o empresariales que
+aparezcan en el cuerpo tambien se transmiten.
+
+El original y el HTML traducido se guardan sin cifrar en la cache local. La memoria de
+traduccion usa Base64, que es reversible y no constituye cifrado. Revisa el registro de
+diagnostico antes de compartirlo.
+
+Desinstalacion
+--------------
+Ejecuta Desinstalar-Traductor.cmd. La cache de traducciones se conserva en el perfil local.

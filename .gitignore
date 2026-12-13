@@ -1,0 +1,29 @@
+# Internal deployment materials and machine-specific backups
+/deploy/
+/backup/
+/.superpowers/
+/docs/superpowers/
+
+# Generated build and test output
+/bin/
+/dist/
+/tests/out/
+*.dll
+*.pdb
+*.exe
+*.zip
+*.pdf
+*.pfx
+*.p12
+*.key
+*.snk
+*.private.pem
+*-private.pem
+obj/
+.vs/
+
+# Local credentials and environment files
+.env
+.env.*
+*.env
+*.cred
